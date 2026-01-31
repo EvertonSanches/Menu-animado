@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #382523b0;
+    color: white;
+    margin: 15px;
+}
+.hello {
+    position: absolute;
+    display: flex;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    transition: opacity 3s ease-in-out ;
+    filter: blur(15px);
+    transition-delay: 1.5s;
+    opacity: 0;
+}
+
+.there{
+    text-align: center; 
+    margin-top: 10%;
+    filter: blur(15px);
+    transition: opacity 3s ease-in-out;
+    transition-delay: 0.5s;
+    opacity: 0;
+}
+img{
+    width: 550px;
+    border-radius: 15px;
+}
+.active{
+    opacity: 1;
+    filter: blur(0);
+}
